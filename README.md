@@ -1,4 +1,4 @@
-🎵 ADx Music V2
+🎵 ADx Music V3
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&pause=1000&color=9B8CFF&center=true&vCenter=true&width=600&lines=Your+Music.+Your+Experience.;Simple.+Beautiful.+Ad-Free.;Made+for+Music+Lovers." alt="Typing SVG" />
