@@ -1,48 +1,43 @@
-🤝 Contributing to ADx Music V2
+# 🤝 Contributing to ADx Music V2
 
-Thank you for your interest in ADx Music!
+Thank you for your interest in **ADx Music V2**! We appreciate feedback, suggestions, and bug reports that help improve the project.
 
-We appreciate feedback, suggestions and bug reports that help improve the project.
+## 💡 How to Contribute
 
-💡 How to Contribute
+You can help improve the project by:
 
-You can contribute by:
+- Reporting bugs
+- Suggesting new features
+- Improving documentation
+- Sharing UI/UX feedback
+- Reporting device compatibility issues
 
-- Reporting bugs.
-- Suggesting new features.
-- Improving documentation.
-- Sharing UI/UX feedback.
-- Reporting compatibility issues.
+## 🐛 Bug Reports
 
-🐛 Bug Reports
+When opening a [bug report](https://github.com/CyberSilicon-Labs/ADx-Music-V2/issues/new?template=bug_report.md), please include:
 
-When reporting a bug, please include:
+1. A clear description of the issue
+2. Steps to reproduce it
+3. Your Android version
+4. Your device model
+5. Screenshots or logs, if available
 
-1. A clear description of the issue.
-2. Steps to reproduce it.
-3. Your Android version.
-4. Your device model.
-5. Screenshots or logs, if available.
+## 💬 Feature Requests
 
-💬 Feature Requests
+When opening a [feature request](https://github.com/CyberSilicon-Labs/ADx-Music-V2/issues/new?template=feature_request.md):
 
-Before suggesting a feature:
+- Explain what the feature should do
+- Describe how it improves the music experience
+- Include examples or mockups where possible
 
-- Explain what the feature should do.
-- Describe how it improves the music experience.
-- Include examples where possible.
+## 🔒 Project Ownership
 
-🔒 Project Ownership
+ADx Music V2 is a proprietary project. Submitting feedback, suggestions, or issues does not grant permission to copy, modify, redistribute, rebrand, or commercially exploit the project.
 
-ADx Music V2 is a proprietary project.
+## 📬 Contact
 
-Submitting feedback or suggestions does not grant permission to copy, modify, redistribute, rebrand or commercially exploit the project.
-
-📬 Contact
-
-Developer: why.ad7rsh
-
-GitHub: https://github.com/both18007-eng
+- **Developer:** CyberSilicon Labs (Ambuj Gupta)
+- **GitHub:** [CyberSilicon-Labs](https://github.com/CyberSilicon-Labs)
 
 ---
 

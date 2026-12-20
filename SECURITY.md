@@ -1,36 +1,34 @@
-🔐 Security Policy
+# 🔐 Security Policy
 
-Security is important to the ADx Music project.
+Security is important to the **ADx Music V2** project. We appreciate responsible security research and reports that help keep ADx Music safe.
 
-We appreciate responsible security research and reports that help keep ADx Music safe.
+## 📌 Supported Versions
 
-📌 Supported Versions
+| Version | Security Updates |
+| :--- | :--- |
+| `2.0.x` | ✅ Current release |
 
-Version| Security Updates
-2.0.x| Current release
-
-🐛 Reporting a Vulnerability
+## 🐛 Reporting a Vulnerability
 
 If you discover a security issue:
 
-1. Do not publicly disclose the vulnerability immediately.
-2. Contact the developer through GitHub.
+1. **Do not** publicly disclose the vulnerability immediately.
+2. Contact the maintainer through [GitHub](https://github.com/CyberSilicon-Labs).
 3. Include a clear description of the issue.
 4. Provide reproduction steps when possible.
-5. Avoid sharing passwords, OAuth tokens or other sensitive information.
+5. Never share passwords, OAuth tokens, or other sensitive credentials.
 
-🔒 Security Recommendations
+## 🔒 Security Recommendations
 
-- Download APK files only from official release sources.
-- Do not share Google OAuth credentials or access tokens.
-- Keep the application updated.
+- Download APK files **only** from the official [GitHub Releases](https://github.com/CyberSilicon-Labs/ADx-Music-V2/releases) page.
+- Never share Google OAuth credentials or access tokens.
+- Keep the application updated to the latest version.
 - Review Android permission requests carefully.
 
-👨‍💻 Maintainer
+## 👨‍💻 Maintainer
 
-why.ad7rsh
-
-GitHub: https://github.com/both18007-eng
+**CyberSilicon Labs (Ambuj Gupta)**  
+GitHub: [CyberSilicon-Labs](https://github.com/CyberSilicon-Labs)
 
 ---
 

@@ -1,42 +1,41 @@
-✨ ADx Music V2 — Features
+# ✨ ADx Music V2 — Features
 
-Your Music. Your Experience.
+*Your Music. Your Experience.*
 
-ADx Music V2 is a modern Android music player combining local music playback with online music discovery.
+**ADx Music V2** is a modern Android music player combining local music playback with online music discovery.
 
-🎵 Music Experience
+## 🎵 Music Experience
 
-- Local music library playback.
-- Online music discovery through YouTube Music integration.
-- Song search.
-- Artist and album information.
-- Playlist browsing and management.
+- Local music library playback
+- Online music discovery through YouTube Music integration
+- Song search
+- Artist and album information
+- Playlist browsing and management
 
-🔐 Account Integration
+## 🔐 Account Integration
 
-- Google OAuth authentication.
-- YouTube Music account integration.
-- Playlist synchronization.
+- Google OAuth authentication
+- YouTube Music account integration
+- Playlist synchronization
 
-🎨 User Interface
+## 🎨 User Interface
 
-- Pixel-inspired design language.
-- Material You-inspired interface.
-- Clean and minimal layout.
-- Modern Android experience.
+- Pixel-inspired design language
+- Material You–inspired interface
+- Clean and minimal layout
+- Modern Android experience
 
-🚫 Listening Experience
+## 🚫 Listening Experience
 
-- Ad-free app experience.
-- Simple and intuitive navigation.
+- Ad-free app experience
+- Simple and intuitive navigation
 
-📱 Platform
+## 📱 Platform
 
-- Android application.
-- Version 2.0.0.
+- Android application
+- Current version: **v2.0.0**
 
 ---
 
-Developer: why.ad7rsh
-
-"Download ADx Music V2" (https://github.com/both18007-eng/ADx-Music-V2/releases/tag/v2.0.0)
+**Developer:** [CyberSilicon Labs (Ambuj Gupta)](https://github.com/CyberSilicon-Labs)  
+[View Releases](https://github.com/CyberSilicon-Labs/ADx-Music-V2/releases)

@@ -1,36 +1,32 @@
-Gradle
-
+# Gradle
 .gradle/
 build/
 **/build/
 
-Android
-
+# Android
 local.properties
 *.iml
 captures/
 .externalNativeBuild/
 .cxx/
 
-Android Studio
-
+# Android Studio / IDE
 .idea/
 .idea/**/*
 !.idea/codeStyles/
 *.log
 
-APK / AAB
-
+# Compiled binaries (APK / AAB)
 *.apk
 *.aab
 
-Signing keys
-
+# Signing keys & secrets
 *.jks
 *.keystore
 keystore.properties
+.env
+.env.*
 
-OS files
-
+# OS files
 .DS_Store
 Thumbs.db

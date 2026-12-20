@@ -1,44 +1,38 @@
-💬 ADx Music V2 — Support
+# 💬 ADx Music V2 — Support
 
-Need help with ADx Music V2? We're here to help!
+Need help with **ADx Music V2**? We're here to help!
 
-🐛 Report a Bug
+## 🐛 Report a Bug
 
-Found something that isn't working?
+Found something that isn't working? Open a [Bug Report](https://github.com/CyberSilicon-Labs/ADx-Music-V2/issues/new?template=bug_report.md) and include:
 
-Please report:
+- What happened
+- What you expected to happen
+- Your Android version
+- Your device model
+- Screenshots or error details, if available
 
-- What happened?
-- What did you expect?
-- Your Android version.
-- Your device model.
-- Screenshots or error details, if available.
+## 💡 Suggest a Feature
 
-💡 Suggest a Feature
+Have an idea to improve ADx Music? Open a [Feature Request](https://github.com/CyberSilicon-Labs/ADx-Music-V2/issues/new?template=feature_request.md) for ideas related to:
 
-Have an idea to improve ADx Music?
+- Music playback
+- User interface and design
+- YouTube Music integration
+- Performance and compatibility
 
-We welcome suggestions related to:
-
-- Music playback.
-- User interface and design.
-- YouTube Music integration.
-- Performance and compatibility.
-
-📥 Download Issues
+## 📥 Download Issues
 
 Always download ADx Music from the official GitHub Releases page:
 
-https://github.com/both18007-eng/ADx-Music-V2/releases
+- [ADx Music V2 — GitHub Releases](https://github.com/CyberSilicon-Labs/ADx-Music-V2/releases)
 
-👨‍💻 Developer
+## 👨‍💻 Developer
 
-why.ad7rsh
+**CyberSilicon Labs (Ambuj Gupta)**  
+GitHub: [CyberSilicon-Labs](https://github.com/CyberSilicon-Labs)
 
-GitHub: https://github.com/both18007-eng
+---
 
-❤️ Thank You
-
-Thank you for using and supporting ADx Music V2!
-
-Your Music. Your Experience.
+Thank you for using and supporting **ADx Music V2**!  
+*Your Music. Your Experience.* ❤️
